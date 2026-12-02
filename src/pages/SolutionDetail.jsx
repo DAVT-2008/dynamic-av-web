@@ -72,7 +72,7 @@ const solutionsData = {
       }
     ] // Add projects here similarly
   },
-  "AUDIO CONFERENCING AND INTERPRETATION SOLUTIONS": {
+  "audio-conferencing-and-interpretation-solution": {
     title: " AUDIO CONFERENCING AND INTERPRETATION SOLUTIONS",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
     heroImage: "https://thfvnext.bing.com/th/id/OIP.beR_g7tG5VRv-2AVvr8WpAAAAA?w=292&h=180&c=7&r=0&o=7&cb=thfvnextfalcon&dpr=1.3&pid=1.7&rm=3",
@@ -149,7 +149,7 @@ const solutionsData = {
       }
     ]
   },
-    "public-Address-System-Solutions": {
+    "public-address-system-solutions": {
     title: "public address system solutions",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
     heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
@@ -192,7 +192,13 @@ const solutionsData = {
 
 export default function SolutionDetail() {
   const { id } = useParams();
-  const data = solutionsData[id];
+  const normalizedId = id?.toLowerCase();
+  const data = normalizedId
+    ? Object.entries(solutionsData).find(
+        ([key]) => key.toLowerCase() === normalizedId
+      )?.[1]
+    : undefined;
+  
 
   if (!data) return <div className="py-40 text-center text-white">Solution not found.</div>;
 
