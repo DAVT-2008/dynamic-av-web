@@ -149,7 +149,7 @@ const solutionsData = {
       }
     ]
   },
-    "public-address-system-solutions": {
+    "public-Address-System-Solutions": {
     title: "public address system solutions",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
     heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
