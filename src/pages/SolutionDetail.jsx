@@ -83,11 +83,7 @@ const solutionsData = {
         details: "Complete acoustic overhaul and 4K digital projection system integration for one of Colombo's most iconic screens.",
         photo: "https://res.cloudinary.com/dfhbz2r4y/image/upload/v1773813077/download_pvu8pi.jpg"
       },
-        name: "Cinnammon lakeside",
-        details: "Complete acoustic overhaul and 4K digital projection system integration for one of Colombo's most iconic screens.",
-        photo: "https://res.cloudinary.com/dfhbz2r4y/image/upload/v1773813077/download_pvu8pi.jpg"
-  
-      },
+       
     {
         name: "The Grand Maitland",
         details: "Immersive 7.1 surround sound installation and high-brightness 3D projection systems for a premium viewing experience.",
