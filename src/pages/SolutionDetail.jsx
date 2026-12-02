@@ -65,15 +65,13 @@ const solutionsData = {
         details: "Immersive 7.1 surround sound installation and high-brightness 3D projection systems for a premium viewing experience.",
         photo: "https://res.cloudinary.com/dtscqhcop/image/upload/v1773394480/hiltonnnnnn_ddqtll.jpg"
       },
-      {
+    {
         name: "Grandbell Hotel",
         details: "Immersive 7.1 surround sound installation and high-brightness 3D projection systems for a premium viewing experience.",
         photo: "https://res.cloudinary.com/dtscqhcop/image/upload/v1773394562/grandbell_pdg7mr.jpg"
       }
-    ] // Add projects here similarly
-  }
-}
-  }, 
+    ]
+  },
   "installed-sound-solutions": {
     title: "Installed Sound Solutions",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
@@ -81,6 +79,10 @@ const solutionsData = {
     features: ["Line Arrays", "Digital Mixing", "Dante Networking"],
     projects: [
       {
+        name: "Cinnammon lakeside",
+        details: "Complete acoustic overhaul and 4K digital projection system integration for one of Colombo's most iconic screens.",
+        photo: "https://res.cloudinary.com/dfhbz2r4y/image/upload/v1773813077/download_pvu8pi.jpg"
+      },
         name: "Cinnammon lakeside",
         details: "Complete acoustic overhaul and 4K digital projection system integration for one of Colombo's most iconic screens.",
         photo: "https://res.cloudinary.com/dfhbz2r4y/image/upload/v1773813077/download_pvu8pi.jpg"
