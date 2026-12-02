@@ -149,6 +149,20 @@ const solutionsData = {
       }
     ]
   },
+  "live-sound-solutions": {
+    title: "Live Sound Solutions",
+    desc: "High-output, tour-grade sound reinforcement systems engineered for concerts, auditoriums, and live events.",
+    heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
+    features: ["Line Array Systems", "Digital Mixing Consoles", "Stage Monitoring", "Dante Audio Networking"],
+    projects: []
+  },
+  "microphone-and-wireless-system-solutions": {
+    title: "Microphone and Wireless System Solutions",
+    desc: "Crystal-clear wired, handheld, lapel, and multi-channel wireless microphone systems for stages, conferences, and houses of worship.",
+    heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
+    features: ["UHF & Digital Wireless", "Multi-Channel RF Coordination", "Handheld & Lapel Systems", "Low-Latency Transmission"],
+    projects: []
+  },
     "public-address-system-solutions": {
     title: "public address system solutions",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
