@@ -72,6 +72,7 @@ const solutionsData = {
       }
     ] // Add projects here similarly
   },
+  {
   "audio-conferencing-and-interpretation-solutions": {
     title: "Audio Conferencing and Interpretation Solutions",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting..",
