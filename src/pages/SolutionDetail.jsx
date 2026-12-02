@@ -72,7 +72,7 @@ const solutionsData = {
       }
     ] // Add projects here similarly
   }
-  ]
+}
   }, 
   "installed-sound-solutions": {
     title: "Installed Sound Solutions",
