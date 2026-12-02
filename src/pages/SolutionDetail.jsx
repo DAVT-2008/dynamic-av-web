@@ -71,15 +71,22 @@ const solutionsData = {
         photo: "https://res.cloudinary.com/dtscqhcop/image/upload/v1773394562/grandbell_pdg7mr.jpg"
       }
     ] // Add projects here similarly
-  },
-  },
-  
+  }
+  ]
+  }, 
   "installed-sound-solutions": {
+    title: "Installed Sound Solutions",
+    desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
+    heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
+    features: ["Line Arrays", "Digital Mixing", "Dante Networking"],
+    projects: [
+      {
         name: "Cinnammon lakeside",
         details: "Complete acoustic overhaul and 4K digital projection system integration for one of Colombo's most iconic screens.",
         photo: "https://res.cloudinary.com/dfhbz2r4y/image/upload/v1773813077/download_pvu8pi.jpg"
+  
       },
-
+    {
         name: "The Grand Maitland",
         details: "Immersive 7.1 surround sound installation and high-brightness 3D projection systems for a premium viewing experience.",
         photo: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid8_adhsdd.jpg"
