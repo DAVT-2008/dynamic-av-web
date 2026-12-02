@@ -111,7 +111,7 @@ const solutionsData = {
     ]
   },
   // ... other solutions (Add 'projects: []' to each)
-  
+  "installed-sound-solutions": {
     title: "Installed Sound Solutions",
     desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
     heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
