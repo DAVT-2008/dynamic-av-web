@@ -97,7 +97,7 @@ export default function Home() {
                 className="absolute bottom-10 right-10 bg-white p-4 rounded-2xl shadow-2xl z-20 border border-slate-100"
               >
                 <img
-                  src="https://res.cloudinary.com/dtscqhcop/image/upload/v1764127303/DAVT_NEW_LOGO_PNG_lhud6n.png"
+                  src="https://res.cloudinary.com/edfufsqc/image/upload/v1796704688/DAV_Logo_new.png"
                   alt="Logo"
                   className="h-8"
                 />
