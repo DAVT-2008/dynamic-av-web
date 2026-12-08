@@ -35,7 +35,7 @@ export default function Navbar() {
   const solutions = [
     "Hospitality Leisure",
     "Cinema Solutions",
-    "Live Sound Solutions",
+    "Houses of Worship",
     "Installed Sound Solutions",
     "Public Address System Solutions",
     "Microphone and Wireless System Solutions",
