@@ -33,7 +33,7 @@ export default function Navbar() {
   ];
 
   const solutions = [
-    "Hospitality Solutions",
+    "Hospitality Leisure",
     "Cinema Solutions",
     "Live Sound Solutions",
     "Installed Sound Solutions",
