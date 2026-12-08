@@ -34,7 +34,7 @@ const solutionsData = {
 
     ]
   },
-  "hospitality-&-leisure": {
+  "hospitality-leisure": {
     title: "Hospitality & Leisure",
     desc: "Mobile, high-fidelity audio solutions for events, performers, and temporary installations.",
     heroImage: "https://res.cloudinary.com/edfufsqc/image/upload/v1796719090/Granbell-Hotel-1200x630-1.jpg",
