@@ -55,7 +55,7 @@ export default function Navbar() {
           <img
             src="https://res.cloudinary.com/edfufsqc/image/upload/v1796703152/DAV_Logo.png"
             alt="Dynamic AV"
-            className="h-9 md:h-14 w-auto transition-transform duration-300 hover:scale-105"
+            className="h-10 md:h-14 w-auto transition-transform duration-300 hover:scale-150"
           />
         </Link>
 
