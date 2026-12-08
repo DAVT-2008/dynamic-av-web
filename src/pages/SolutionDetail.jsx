@@ -155,7 +155,13 @@ const solutionsData = {
     desc: "High-output, tour-grade sound reinforcement systems engineered for concerts, auditoriums, and live events.",
     heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
     features: ["Line Array Systems", "Digital Mixing Consoles", "Stage Monitoring", "Dante Audio Networking"],
-    projects: []
+    projects: [
+      {
+        name: "MIRACLE DOME",
+        details: "The Miracle Dome’s complete audio infrastructure was custom-built and deployed featuring JBL line arrays, TOA systems, and Sennheiser microphones—delivering pristine vocal intelligibility and high-impact sound for every event.",
+        photo: "https://res.cloudinary.com/edfufsqc/image/upload/v1796717678/Miracle_Dome.jpg"
+      },
+      ]
   },
   "microphone-and-wireless-system-solutions": {
     title: "Microphone and Wireless System Solutions",
