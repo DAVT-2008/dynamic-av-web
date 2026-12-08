@@ -53,7 +53,7 @@ export default function Navbar() {
         {/* 1. LOGO */}
         <Link to="/" className="relative z-[1001] flex-shrink-0">
           <img
-            src="https://res.cloudinary.com/dtscqhcop/image/upload/v1764127303/DAVT_NEW_LOGO_PNG_lhud6n.png"
+            src="https://res.cloudinary.com/edfufsqc/image/upload/v1796703152/DAV_Logo.png"
             alt="Dynamic AV"
             className="h-9 md:h-14 w-auto transition-transform duration-300 hover:scale-105"
           />
