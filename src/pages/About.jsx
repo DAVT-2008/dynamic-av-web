@@ -101,7 +101,7 @@ export default function About() {
           <div className="flex flex-col md:flex-row items-end justify-between mb-24 gap-8">
             <div className="max-w-xl">
               <h2 className="text-5xl md:text-7xl font-black uppercase tracking-tighter leading-none">
-                LEADERSHIP <br /><span className="text-red-700">ARCHITECTS</span>
+                DIRECTORS <br /><span className="text-red-700">LEADERSHIP</span>
               </h2>
               <p className="text-slate-500 mt-6 font-mono text-[10px] uppercase tracking-[0.5em]">Board of Directors // Governance</p>
             </div>
