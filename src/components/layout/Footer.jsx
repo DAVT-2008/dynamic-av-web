@@ -45,7 +45,7 @@ export default function Footer() {
             <Link to="/" className="inline-block">
               <div className="bg-white p-4 rounded-2xl shadow-2xl transition-transform hover:scale-105 duration-500">
                 <img
-                  src="https://res.cloudinary.com/dtscqhcop/image/upload/v1770263450/DAVT_Logo_HD_h36xcy.png"
+                  src="https://res.cloudinary.com/edfufsqc/image/upload/v1796707512/Dynamic_AV_new_logo.png"
                   alt="Dynamic AV"
                   className="h-10 w-auto object-contain" 
                 />
