@@ -150,16 +150,21 @@ const solutionsData = {
       }
     ]
   },
-  "live-sound-solutions": {
-    title: "Live Sound Solutions",
+  "houses-of-worship": {
+    title: "Houses of Worship",
     desc: "High-output, tour-grade sound reinforcement systems engineered for concerts, auditoriums, and live events.",
     heroImage: "https://res.cloudinary.com/edfufsqc/image/upload/v1796718534/audio-mixing-console-streaming-live-broadcast_1035562-221.avif",
     features: ["Line Array Systems", "Digital Mixing Consoles", "Stage Monitoring", "Dante Audio Networking"],
     projects: [
       {
-        name: "MIRACLE DOME",
+        name: "MIRACLE DOME-KATUNAYAKA",
         details: "We delivered Miracle Dome as a single-source build, taking care of system design, physical installation, integration, and tuning. JBL line arrays handle main coverage,and Sennheiser microphones cover presenters and live stage use so everything operates as one system rather than stitched together gear",
         photo: "https://res.cloudinary.com/edfufsqc/image/upload/v1796717678/Miracle_Dome.jpg"
+      },
+      {
+        name: "THE HARARE HIPPODROME COFERENCE CENTRE-ZIMBABWE",
+        details: "Built end-to-end for a 5,000-seat crowd in Zimbabwe, the Harare Hippodrome Conference Centre brings design, installation, integration, and tuning under one roof—covering PA, microphones, stage lighting, and acoustic treatment so speech, worship, and stage cues work together",
+        photo: "https://res.cloudinary.com/edfufsqc/image/upload/v1796728856/Zimbabe.png"
       },
       ]
   },
