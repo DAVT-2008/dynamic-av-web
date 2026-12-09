@@ -12,12 +12,12 @@ export default function About() {
     {
       name: "Malik Fernando",
       role: "Managing Director/CEO",
-      image: "https://res.cloudinary.com/dtscqhcop/image/upload/v1771475011/WhatsApp_Image_2026-02-19_at_09.52.53_x1p7m8.jpg",
+      image: "https://res.cloudinary.com/edfufsqc/image/upload/v1796798391/MR.Malik.jpg",
     },
     {
       name: "Dr. Manil Fernando",
       role: "Director",
-      image: "https://res.cloudinary.com/dtscqhcop/image/upload/v1771475011/WhatsApp_Image_2026-02-19_at_09.52.55_ha70i1.jpg",
+      image: "https://res.cloudinary.com/edfufsqc/image/upload/v1796798390/DR.Manil.jpg",
     },
     {
       name: "Thomas Daetwyler",
