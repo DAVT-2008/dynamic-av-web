@@ -186,7 +186,7 @@ const solutionsData = {
     desc: "Engineered audio, stage lighting, and room acoustics for auditoriums—designed, installed, integrated, and commissioned for consistent speech intelligibility from front row to balcony.",
     heroImage: "https://res.cloudinary.com/edfufsqc/image/upload/v1796733831/istockphoto-1064032738-612x612.jpg",
     projects: []
-    
+  }
   },
     "public-address-system-solutions": {
     title: "public address system solutions",
