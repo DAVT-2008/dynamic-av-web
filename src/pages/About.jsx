@@ -8,11 +8,7 @@ export default function About() {
       role: "Chairman",
       image: "https://res.cloudinary.com/dtscqhcop/image/upload/v1771133935/WhatsApp_Image_2026-02-15_at_11.08.09_sxcisf.jpg",
     },
-    {
-      name: "Mohan Abeysinghe",
-      role: "Deputy Chairman",
-      image: "https://res.cloudinary.com/dtscqhcop/image/upload/v1763975687/Picture-1.jpg-1-12_lakvqy.webp",
-    },
+    
     {
       name: "Malik Fernando",
       role: "Managing Director/CEO",
@@ -27,6 +23,11 @@ export default function About() {
       name: "Thomas Daetwyler",
       role: "Director",
       image: "https://res.cloudinary.com/dtscqhcop/image/upload/v1771475011/WhatsApp_Image_2026-02-19_at_09.52.59_zp9r7d.jpg", // Replace with actual image link
+    },
+    {
+      name: "Sina Huang",
+      role: "Director",
+      image: "https://res.cloudinary.com/edfufsqc/image/upload/v1796798035/Screenshot_2026-10-29_140917.png",
     },
   ];
 
