@@ -69,7 +69,7 @@ const solutionsData = {
         name: "Grandbell Hotel",
         details: "Immersive 7.1 surround sound installation and high-brightness 3D projection systems for a premium viewing experience.",
         photo: "https://res.cloudinary.com/dtscqhcop/image/upload/v1773394562/grandbell_pdg7mr.jpg"
-      }
+      },
       {
         name: "Heritance Aarah-Maldives",
         details: "End-to-end Public Address (PA) system for Heritance Aarah, Maldives—designed, installed, and commissioned by our team for reliable resort-wide paging and announcements.",
