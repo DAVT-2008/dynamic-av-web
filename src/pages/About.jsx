@@ -22,7 +22,7 @@ export default function About() {
     {
       name: "Thomas Daetwyler",
       role: "Director",
-      image: "https://res.cloudinary.com/dtscqhcop/image/upload/v1771475011/WhatsApp_Image_2026-02-19_at_09.52.59_zp9r7d.jpg", // Replace with actual image link
+      image: "https://res.cloudinary.com/edfufsqc/image/upload/v1796800917/Thomas_Daetwyler.jpg", // Replace with actual image link
     },
     {
       name: "Sina Huang",
