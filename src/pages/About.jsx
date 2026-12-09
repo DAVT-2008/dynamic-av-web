@@ -17,7 +17,7 @@ export default function About() {
     {
       name: "Dr. Manil Fernando",
       role: "Director",
-      image: "https://res.cloudinary.com/edfufsqc/image/upload/v1796798390/DR.Manil.jpg",
+      image: "https://res.cloudinary.com/edfufsqc/image/upload/v1796798997/DR.Manil.jpg",
     },
     {
       name: "Thomas Daetwyler",
