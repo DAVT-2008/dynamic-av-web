@@ -39,7 +39,7 @@ export default function Navbar() {
     "Auditorium Solutions",
     "Installed Sound Solutions",
     "Public Address System Solutions",
-    "Microphone and Wireless System Solutions",
+    "Conferencing Solutions",
   ];
 
   return (
