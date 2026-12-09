@@ -156,6 +156,18 @@ const solutionsData = {
       }
     ]
   },
+  "auditorium-solutions": {
+    title: "Auditorium Solutions",
+    desc: "Professional grade audio rigs for concerts, festivals, and live broadcasting.",
+    heroImage: "https://res.cloudinary.com/edfufsqc/image/upload/v1796803909/istockphoto-1367053047-612x612.jpg",
+    projects: [
+      {
+        name: "Presidental Secretariate – SRI LANKA ",
+        details: "The Conference & Interpretation System at the Presidential Secretariat, Sri Lanka was designed, installed, and integrated by our team to support clear delegate speech and real-time multilingual proceedings.",
+        photo: "https://res.cloudinary.com/edfufsqc/image/upload/v1796803763/Presidental_Secretariate_SRI_LANKA.jpg"
+      }
+   ]
+ },
   "houses-of-worship": {
     title: "Houses of Worship",
     desc: "High-output, tour-grade sound reinforcement systems engineered for concerts, auditoriums, and live events.",
