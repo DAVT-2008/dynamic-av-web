@@ -174,8 +174,8 @@ const solutionsData = {
       },
       ]
   },
-  "microphone-and-wireless-system-solutions": {
-    title: "Microphone and Wireless System Solutions",
+  "conferecing-solutions": {
+    title: "Conferencing Solutions",
     desc: "Crystal-clear wired, handheld, lapel, and multi-channel wireless microphone systems for stages, conferences, and houses of worship.",
     heroImage: "https://res.cloudinary.com/dtscqhcop/image/upload/v1764137791/grid_qgwr1b.jpg",
     features: ["UHF & Digital Wireless", "Multi-Channel RF Coordination", "Handheld & Lapel Systems", "Low-Latency Transmission"],
