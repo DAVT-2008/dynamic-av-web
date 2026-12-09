@@ -175,7 +175,7 @@ const solutionsData = {
       },
       ]
   },
-     "conferecing-solutions": {
+     "conferencing-solutions": {
     title: "Conferencing Solutions",
     desc: "Engineered audio and video conferencing systems for boardrooms, council chambers, and hybrid meeting spaces—designed, installed, integrated, and commissioned for clear speech and effortless call control.",
     heroImage: "https://res.cloudinary.com/edfufsqc/image/upload/v1796803909/istockphoto-1367053047-612x612.jpg",
