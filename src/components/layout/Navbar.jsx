@@ -36,7 +36,6 @@ export default function Navbar() {
     "Hospitality Leisure",
     "Cinema Solutions",
     "Houses of Worship",
-    "Auditorium Solutions",
     "Installed Sound Solutions",
     "Public Address System Solutions",
     "Conferencing Solutions",
